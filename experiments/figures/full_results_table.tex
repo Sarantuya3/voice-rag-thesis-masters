@@ -1,0 +1,20 @@
+
+\begin{table}[h]
+\centering
+\caption{Full Voice-RAG Experiment Results (6 Configurations)}
+\label{tab:full_results}
+\begin{tabular}{llcccccccc}
+\toprule
+\textbf{Whisper} & \textbf{LLM} & \textbf{WER} & \textbf{CER} & \textbf{HR@1} & \textbf{HR@5} & \textbf{ASR} & \textbf{Retr} & \textbf{LLM} & \textbf{Total} \\
+ &  &  &  &  &  & \textbf{(ms)} & \textbf{(ms)} & \textbf{(ms)} & \textbf{(ms)} \\
+\midrule
+Tiny & 4bit & 2.09\% & 0.57\% & 8\% & 34\% & 311 & 32 & 7703 & 9709 \\
+Tiny & 8bit & 2.09\% & 0.57\% & 8\% & 34\% & 272 & 31 & 8427 & 10045 \\
+Base & 4bit & 2.25\% & 0.41\% & 8\% & 34\% & 462 & 29 & 8006 & 10330 \\
+Base & 8bit & 2.25\% & 0.41\% & 8\% & 34\% & 413 & 29 & 8283 & 10018 \\
+Medium & 4bit & 1.02\% & 0.18\% & 8\% & 34\% & 758 & 30 & 7950 & 10141 \\
+Medium & 8bit & 1.02\% & 0.18\% & 8\% & 34\% & 750 & 30 & 9002 & 10985 \\
+
+\bottomrule
+\end{tabular}
+\end{table}

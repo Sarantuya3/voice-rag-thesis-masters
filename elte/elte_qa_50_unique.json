@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "question": "What is the maximum uninterrupted period for suspending student status?",
+    "answer": "The uninterrupted period of suspension shall not be longer than two consecutive semesters.",
+    "source_page": 13
+  },
+  {
+    "id": 2,
+    "question": "In which languages is the diploma issued at ELTE?",
+    "answer": "The diploma is an official document issued by the University in Hungarian and English.",
+    "source_page": 17
+  },
+  {
+    "id": 3,
+    "question": "What percentage of extra credits can tutored students take beyond the mandatory number?",
+    "answer": "Credits completed within the framework of the tutorial will not be deducted from the extra 10% of tuition-free credits.",
+    "source_page": 35
+  },
+  {
+    "id": 4,
+    "question": "What is the minimum credit value for recognizing prior learning?",
+    "answer": "Credit values of less than 1 credit may also be recognized.",
+    "source_page": 38
+  },
+  {
+    "id": 5,
+    "question": "How many credits must be completed at ELTE after transfer for programmes requiring 180 credits?",
+    "answer": "In the case of programmes where the curriculum requires 180 credits, students must complete a minimum of 30 credits at ELTE.",
+    "source_page": 42
+  },
+  {
+    "id": 6,
+    "question": "What is the maximum percentage of credits that can be recognized through credit transfer?",
+    "answer": "The overall credit value of credits recognized in credit transfer cannot be higher than 50% of the total credits required.",
+    "source_page": 43
+  },
+  {
+    "id": 7,
+    "question": "How many credits are required for optional specializations?",
+    "answer": "Optional specializations require at least 15 credits.",
+    "source_page": 44
+  },
+  {
+    "id": 8,
+    "question": "What percentage of credits in the training schedule should be completed in a given semester?",
+    "answer": "Students should complete at least 10% of the credits in the training schedule.",
+    "source_page": 45
+  },
+  {
+    "id": 9,
+    "question": "Within how many days can a student request cancellation of semester registration due to illness?",
+    "answer": "The student can request cancellation within 8 days of the emergence or abatement of the problem.",
+    "source_page": 47
+  },
+  {
+    "id": 10,
+    "question": "How many credits per semester are recommended in the model curriculum?",
+    "answer": "The model curriculum recommends approximately 30 credits per semester.",
+    "source_page": 51
+  },
+  {
+    "id": 11,
+    "question": "What is the maximum number of credits in a partial study programme over four semesters?",
+    "answer": "No more than 70 credits can be obtained over four consecutive semesters.",
+    "source_page": 56
+  },
+  {
+    "id": 12,
+    "question": "How many days does the course registration period last?",
+    "answer": "The course registration period lasts 12 days.",
+    "source_page": 61
+  },
+  {
+    "id": 13,
+    "question": "What is the minimum capacity that must be maintained for courses?",
+    "answer": "Courses must maintain at least 10% of the original capacity for waiting lists.",
+    "source_page": 62
+  },
+  {
+    "id": 14,
+    "question": "What percentage penalty applies for exceeding the tuition-free credit limit?",
+    "answer": "A 15% penalty fee applies for credits completed beyond the tuition-free limit.",
+    "source_page": 64
+  },
+  {
+    "id": 15,
+    "question": "What percentage score is needed for a good grade on the five-point scale?",
+    "answer": "A good grade requires achieving at least 67% of the maximum score.",
+    "source_page": 72
+  },
+  {
+    "id": 16,
+    "question": "Within how many days must the instructor enter grades after the examination period?",
+    "answer": "The instructor must enter grades within 8 days after the examination period ends.",
+    "source_page": 73
+  },
+  {
+    "id": 17,
+    "question": "What is the maximum grade improvement percentage allowed?",
+    "answer": "Grade improvement cannot exceed 120% of the original performance.",
+    "source_page": 75
+  },
+  {
+    "id": 18,
+    "question": "How many hours before an exam can a student register or cancel?",
+    "answer": "Students can register or cancel exam registration at the latest 24 hours before the exam.",
+    "source_page": 76
+  },
+  {
+    "id": 19,
+    "question": "Within how many working days must technical exam issues be reported?",
+    "answer": "Technical issues during exams must be reported within 3 working days.",
+    "source_page": 78
+  },
+  {
+    "id": 20,
+    "question": "Within how many days must the thesis supervisor be notified of the thesis topic?",
+    "answer": "The thesis supervisor must be notified within 30 days of topic registration.",
+    "source_page": 80
+  },
+  {
+    "id": 21,
+    "question": "Within how many years after obtaining the final certificate can a student take the final exam?",
+    "answer": "Students may take the final exam within 2 years of the expiry of their student status.",
+    "source_page": 89
+  },
+  {
+    "id": 22,
+    "question": "How many months before the final exam period must students register?",
+    "answer": "Students must register at least 3 months before the final examination period.",
+    "source_page": 91
+  },
+  {
+    "id": 23,
+    "question": "Within how many days can a student appeal a final exam result?",
+    "answer": "Appeals must be submitted within 30 days of receiving the result.",
+    "source_page": 92
+  },
+  {
+    "id": 24,
+    "question": "For how many years must student records be retained?",
+    "answer": "Student records must be retained for 75 years.",
+    "source_page": 94
+  },
+  {
+    "id": 25,
+    "question": "What percentage of scholarship funds goes to academic scholarships?",
+    "answer": "Academic scholarships receive 56% of the scholarship allocation.",
+    "source_page": 99
+  },
+  {
+    "id": 26,
+    "question": "What percentage weight does family income have in social grant calculations?",
+    "answer": "Family income accounts for 25% of the social grant calculation.",
+    "source_page": 104
+  },
+  {
+    "id": 27,
+    "question": "Within how many days must approved grants be paid?",
+    "answer": "Approved grants must be paid within 30 days of the decision.",
+    "source_page": 105
+  },
+  {
+    "id": 28,
+    "question": "What is the maximum scholarship amount as a percentage of the base amount?",
+    "answer": "The maximum scholarship can be 300% of the base amount.",
+    "source_page": 106
+  },
+  {
+    "id": 29,
+    "question": "Within how many days must the final certificate be issued after meeting requirements?",
+    "answer": "The final certificate must be issued within 20 days of meeting all requirements.",
+    "source_page": 110
+  },
+  {
+    "id": 30,
+    "question": "What percentage of dormitory places are reserved for first-year students?",
+    "answer": "At least 30% of dormitory places are reserved for first-year students.",
+    "source_page": 115
+  },
+  {
+    "id": 31,
+    "question": "What percentage discount applies to students with excellent academic performance in dormitories?",
+    "answer": "Students with excellent academic performance receive a 5% discount on dormitory fees.",
+    "source_page": 116
+  },
+  {
+    "id": 32,
+    "question": "What percentage late fee applies to overdue tuition payments?",
+    "answer": "A 10% late fee applies to overdue tuition payments.",
+    "source_page": 119
+  },
+  {
+    "id": 33,
+    "question": "What percentage of tuition is refunded if a student withdraws in the first week?",
+    "answer": "Students withdrawing in the first week receive a 100% tuition refund.",
+    "source_page": 120
+  },
+  {
+    "id": 34,
+    "question": "Within how many days must payment extension requests be submitted?",
+    "answer": "Payment extension requests must be submitted within 30 days of the original deadline.",
+    "source_page": 122
+  },
+  {
+    "id": 35,
+    "question": "What is the maximum duration for tuition payment plans?",
+    "answer": "Tuition payment plans can extend up to 10 years.",
+    "source_page": 123
+  },
+  {
+    "id": 36,
+    "question": "What percentage of required credits must be completed for scholarship eligibility?",
+    "answer": "Students must complete at least 50% of required credits to be eligible for scholarships.",
+    "source_page": 124
+  },
+  {
+    "id": 37,
+    "question": "Within how many days can a first-instance decision be appealed?",
+    "answer": "First-instance decisions can be appealed within 15 days.",
+    "source_page": 127
+  },
+  {
+    "id": 38,
+    "question": "Within how many days must first-instance administrative decisions be made?",
+    "answer": "First-instance administrative decisions must be made within 30 days.",
+    "source_page": 128
+  },
+  {
+    "id": 39,
+    "question": "Within how many days must supporting documents be submitted after a request?",
+    "answer": "Supporting documents must be submitted within 8 days of the request.",
+    "source_page": 132
+  },
+  {
+    "id": 40,
+    "question": "For how many years are disciplinary records retained after sanctions expire?",
+    "answer": "Disciplinary records are retained for 3 years after the sanction expires.",
+    "source_page": 135
+  },
+  {
+    "id": 41,
+    "question": "Within how many working days must documents be forwarded in appeals?",
+    "answer": "Documents must be forwarded within 2 working days in appeals proceedings.",
+    "source_page": 137
+  },
+  {
+    "id": 42,
+    "question": "How many working days does a student have to provide a statement if absent from hearing?",
+    "answer": "Students have 5 working days to provide a statement if absent from a hearing.",
+    "source_page": 145
+  },
+  {
+    "id": 43,
+    "question": "Within how many days must disciplinary proceedings be initiated after learning of the offense?",
+    "answer": "Disciplinary proceedings must be initiated within 30 days of learning about the offense.",
+    "source_page": 147
+  },
+  {
+    "id": 44,
+    "question": "Within how many days must a student be notified of disciplinary proceedings?",
+    "answer": "Students must be notified of disciplinary proceedings within 8 days.",
+    "source_page": 151
+  },
+  {
+    "id": 45,
+    "question": "How many days in advance must students be notified of disciplinary hearings?",
+    "answer": "Students must receive notice of disciplinary hearings at least 8 days in advance.",
+    "source_page": 153
+  },
+  {
+    "id": 46,
+    "question": "Within how many days must a disciplinary decision be made after the hearing?",
+    "answer": "Disciplinary decisions must be made within 5 days of the hearing.",
+    "source_page": 157
+  },
+  {
+    "id": 47,
+    "question": "Within how many days must disciplinary appeal decisions be communicated?",
+    "answer": "Disciplinary appeal decisions must be communicated within 30 days.",
+    "source_page": 158
+  },
+  {
+    "id": 48,
+    "question": "Within how many days can legal remedies be sought against disciplinary decisions?",
+    "answer": "Legal remedies can be sought within 15 days of receiving the decision.",
+    "source_page": 166
+  },
+  {
+    "id": 49,
+    "question": "How many months before the internship must students submit their application?",
+    "answer": "Internship applications must be submitted at least 3 months before the start date.",
+    "source_page": 179
+  },
+  {
+    "id": 50,
+    "question": "Within how many working days must scholarship applications be published?",
+    "answer": "Scholarship applications must be published within 8 working days.",
+    "source_page": 199
+  }
+]

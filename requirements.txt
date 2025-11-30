@@ -1,0 +1,25 @@
+# Core RAG Framework
+llama-index>=0.10.0
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+llama-index-vector-stores-chroma
+
+# Vector Database
+chromadb>=0.4.0
+
+# Speech Processing
+openai-whisper>=20231117
+TTS>=0.22.0
+
+# Document Processing (conditional imports)
+python-docx>=1.1.0
+PyPDF2>=3.0.0
+pymupdf>=1.23.0
+
+# Audio Processing
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Utilities
+tqdm>=4.65.0
+psutil>=5.9.0
